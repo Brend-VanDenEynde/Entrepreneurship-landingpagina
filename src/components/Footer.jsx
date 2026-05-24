@@ -73,10 +73,10 @@ export default function Footer() {
         </div>
 
         <div className="ft-bottom">
-          <div>© 2026 Bugbook · Brend Van Den Eynde · BE 0789.456.123</div>
+          <div>© 2026 Bugbook</div>
           <div className="legal">
             <span>🇪🇺 Gehost in EU-WEST</span>
-            <span>Made in Antwerpen, België</span>
+            <span>Made in Brussel, België</span>
           </div>
         </div>
       </div>
